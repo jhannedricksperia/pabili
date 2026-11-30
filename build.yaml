@@ -1,0 +1,77 @@
+targets:
+  $default:
+    builders:
+      freezed:
+        enabled: true
+        options:
+          freezed:
+            generate_to_json: true
+      json_serializable:
+        enabled: true
+        options:
+          json_serializable:
+            generate_to_json: true
+            create_factory: true
+      drift_dev:
+        enabled: true
+        options:
+          drift_dev:
+            # Generate code for all drift files
+            include:
+              - lib/data/local/database/app_database.dart
+            # Exclude generated files from analysis
+            skip_generated_files: true
+      build_runner:
+        enabled: true
+        options:
+          build_runner:
+            # Delete conflicting outputs on rebuild
+            delete_conflicting_outputs: true
+
+# Global configuration
+builders:
+  freezed:
+    target: ":freezed"
+    import: "package:freezed/builder.dart"
+    builder_factories: ["freezed"]
+    auto_apply: dependents
+    build_extensions:
+      ".dart":
+        - ".freezed.dart"
+        - ".g.dart"
+    build_to: source
+    applies_builders: ["json_serializable"]
+    required_inputs:
+      - "*.dart"
+    defaults:
+      generate_to_json: true
+
+  json_serializable:
+    target: ":json_serializable"
+    import: "package:json_serializable/builder.dart"
+    builder_factories: ["jsonSerializable"]
+    auto_apply: dependents
+    build_extensions:
+      ".dart":
+        - ".g.dart"
+    build_to: source
+    required_inputs:
+      - "*.dart"
+    defaults:
+      generate_to_json: true
+      create_factory: true
+
+  drift_dev:
+    target: ":drift_dev"
+    import: "package:drift_dev/builder.dart"
+    builder_factories: ["drift_dev"]
+    auto_apply: dependents
+    build_extensions:
+      ".dart":
+        - ".drift.dart"
+        - ".g.dart"
+    build_to: source
+    required_inputs:
+      - "*.dart"
+    defaults:
+      skip_generated_files: true

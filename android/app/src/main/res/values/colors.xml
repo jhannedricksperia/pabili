@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="pabili_green">#22C55E</color>
+    <color name="pabili_green_dark">#16A34A</color>
+    <color name="pabili_orange">#F97316</color>
+    <color name="pabili_orange_dark">#EA580C</color>
+    <color name="colorPrimary">@color/pabili_green</color>
+    <color name="colorPrimaryDark">@color/pabili_green_dark</color>
+    <color name="colorAccent">@color/pabili_orange</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorBackground">#FAFAFA</color>
+    <color name="colorError">#EF4444</color>
+    <color name="colorWarning">#F59E0B</color>
+    <color name="colorSuccess">#10B981</color>
+    <color name="colorInfo">#3B82F6</color>
+</resources>

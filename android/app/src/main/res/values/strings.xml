@@ -1,0 +1,125 @@
+<resources>
+    <string name="app_name">PABILI</string>
+    <string name="app_short_name">PABILI</string>
+
+    <!-- Permissions -->
+    <string name="permission_camera_rationale">This app needs camera access to scan barcodes.</string>
+    <string name="permission_bluetooth_rationale">This app needs Bluetooth to connect to printers and scanners.</string>
+    <string name="permission_usb_rationale">This app needs USB access to connect to printers and scanners.</string>
+    <string name="permission_storage_rationale">This app needs storage access to save receipts and exports.</string>
+    <string name="permission_notification_rationale">This app needs notification permission for sync alerts.</string>
+
+    <!-- Errors -->
+    <string name="error_no_connection">No internet connection. Working offline.</string>
+    <string name="error_sync_failed">Sync failed. Will retry automatically.</string>
+    <string name="error_printer_not_found">Printer not found. Please pair device first.</string>
+    <string name="error_printer_connection">Failed to connect to printer.</string>
+    <string name="error_printer_paper_out">Printer is out of paper.</string>
+    <string name="error_scanner_not_found">Scanner not found.</string>
+    <string name="error_insufficient_stock">Insufficient stock for this item.</string>
+    <string name="error_invalid_quantity">Please enter a valid quantity.</string>
+    <string name="error_cart_empty">Cart is empty. Add items first.</string>
+    <string name="error_payment_mismatch">Payment amount does not match total.</string>
+
+    <!-- Success -->
+    <string name="success_sale_completed">Sale completed successfully!</string>
+    <string name="success_receipt_printed">Receipt printed.</string>
+    <string name="success_data_synced">Data synced successfully.</string>
+    <string name="success_settings_saved">Settings saved.</string>
+
+    <!-- UI Labels -->
+    <string name="label_scan_barcode">Scan Barcode</string>
+    <string name="label_search_products">Search Products</string>
+    <string name="label_add_to_cart">Add to Cart</string>
+    <string name="label_checkout">Checkout</string>
+    <string name="label_pay_cash">Pay Cash</string>
+    <string name="label_pay_card">Pay Card</string>
+    <string name="label_pay_gcash">Pay GCash</string>
+    <string name="label_pay_maya">Pay Maya</string>
+    <string name="label_print_receipt">Print Receipt</string>
+    <string name="label_email_receipt">Email Receipt</string>
+    <string name="label_new_sale">New Sale</string>
+    <string name="label_hold_cart">Hold Cart</string>
+    <string name="label_refund">Refund</string>
+    <string name="label_void">Void</string>
+    <string name="label_discount">Discount</string>
+    <string name="label_tax">Tax</string>
+    <string name="label_total">Total</string>
+    <string name="label_change">Change</string>
+    <string name="label_subtotal">Subtotal</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_dark_mode">Dark Mode</string>
+    <string name="settings_dark_mode_summary">Use dark theme</string>
+    <string name="settings_sound">Sound Effects</string>
+    <string name="settings_sound_summary">Play sounds on actions</string>
+    <string name="settings_haptic">Haptic Feedback</string>
+    <string name="settings_haptic_summary">Vibrate on button press</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_currency">Currency</string>
+    <string name="settings_receipt">Receipt</string>
+    <string name="settings_auto_print">Auto Print</string>
+    <string name="settings_auto_print_summary">Print receipt automatically after sale</string>
+    <string name="settings_show_tax">Show Tax</string>
+    <string name="settings_show_tax_summary">Display tax breakdown on receipt</string>
+    <string name="settings_show_discount">Show Discount</string>
+    <string name="settings_show_discount_summary">Display discounts on receipt</string>
+    <string name="settings_receipt_header">Receipt Header</string>
+    <string name="settings_receipt_footer">Receipt Footer</string>
+    <string name="settings_receipt_width">Receipt Width</string>
+    <string name="settings_tax">Tax & Business</string>
+    <string name="settings_tax_rate">Default Tax Rate</string>
+    <string name="settings_data_sync">Data & Sync</string>
+    <string name="settings_sync_now">Sync Now</string>
+    <string name="settings_sync_now_summary">Manually trigger data synchronization</string>
+    <string name="settings_export_data">Export Data</string>
+    <string name="settings_export_data_summary">Export all data to file</string>
+    <string name="settings_clear_data">Clear Local Data</string>
+    <string name="settings_clear_data_summary">Remove all local data (requires re-sync)</string>
+    <string name="settings_hardware">Hardware</string>
+    <string name="settings_printer">Thermal Printer</string>
+    <string name="settings_scanner">Barcode Scanner</string>
+    <string name="settings_cash_drawer">Cash Drawer</string>
+
+    <!-- Reports -->
+    <string name="reports_title">Reports</string>
+    <string name="reports_sales">Sales Summary</string>
+    <string name="reports_products">Top Products</string>
+    <string name="reports_payments">Payment Methods</string>
+    <string name="reports_hourly">Hourly Sales</string>
+    <string name="reports_date_from">From</string>
+    <string name="reports_date_to">To</string>
+    <string name="reports_export">Export</string>
+
+    <!-- Inventory -->
+    <string name="inventory_title">Inventory</string>
+    <string name="inventory_stock_levels">Stock Levels</string>
+    <string name="inventory_low_stock">Low Stock</string>
+    <string name="inventory_reorder">Reorder</string>
+    <string name="inventory_adjustment">Stock Adjustment</string>
+    <string name="inventory_transfer">Stock Transfer</string>
+    <string name="inventory_export">Export</string>
+
+    <!-- Customers -->
+    <string name="customers_title">Customers</string>
+    <string name="customers_add">Add Customer</string>
+    <string name="customers_search">Search Customers</string>
+    <string name="customers_loyalty">Loyalty Points</string>
+    <string name="customers_credit">Store Credit</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_confirm_title">Confirm</string>
+    <string name="dialog_confirm_clear_cart">Clear all items from cart?</string>
+    <string name="dialog_confirm_refund">Process refund for this order?</string>
+    <string name="dialog_confirm_void">Void this order?</string>
+    <string name="dialog_confirm_clear_data">This will delete all local data. Continue?</string>
+    <string name="dialog_yes">Yes</string>
+    <string name="dialog_no">No</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="dialog_ok">OK</string>
+    <string name="dialog_save">Save</string>
+    <string name="dialog_delete">Delete</string>
+    <string name="dialog_edit">Edit</string>
+</resources>

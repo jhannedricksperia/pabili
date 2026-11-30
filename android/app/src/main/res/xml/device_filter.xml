@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Common thermal printer USB IDs -->
+    <usb-device vendor-id="0x0483" product-id="0x5740" />  <!-- Generic ESC/POS -->
+    <usb-device vendor-id="0x04B8" product-id="0x0E20" />  <!-- Epson TM-T20 -->
+    <usb-device vendor-id="0x04B8" product-id="0x0E15" />  <!-- Epson TM-T88V -->
+    <usb-device vendor-id="0x04B8" product-id="0x0E11" />  <!-- Epson TM-T70 -->
+    <usb-device vendor-id="0x04B8" product-id="0x0E28" />  <!-- Epson TM-m30 -->
+    <usb-device vendor-id="0x1FC9" product-id="0x2016" />  <!-- Star TSP100 -->
+    <usb-device vendor-id="0x1FC9" product-id="0x2017" />  <!-- Star TSP143 -->
+    <usb-device vendor-id="0x1FC9" product-id="0x2018" />  <!-- Star mPOP -->
+    <usb-device vendor-id="0x0DD4" product-id="0x0119" />  <!-- Bixolon SRP-350 -->
+    <usb-device vendor-id="0x0DD4" product-id="0x011A" />  <!-- Bixolon SRP-350plus -->
+    <usb-device vendor-id="0x0DD4" product-id="0x012C" />  <!-- Bixolon SRP-275 -->
+    <usb-device vendor-id="0x1504" product-id="0x0001" />  <!-- Generic USB Printer -->
+    <usb-device vendor-id="0x1504" product-id="0x0002" />  <!-- Generic USB Printer 2 -->
+    <usb-device vendor-id="0x0416" product-id="0x5011" />  <!-- Winpos -->
+    <usb-device vendor-id="0x0416" product-id="0x5012" />  <!-- Winpos 2 -->
+    <usb-device vendor-id="0x1AD5" product-id="0x0100" />  <!-- Sunmi -->
+    <usb-device vendor-id="0x1AD5" product-id="0x0200" />  <!-- Sunmi V2 -->
+    <usb-device vendor-id="0x1AD5" product-id="0x0300" />  <!-- Sunmi V3 -->
+    <!-- Allow any printer class device -->
+    <usb-device class="0x07" subclass="0x01" protocol="0x02" />
+</resources>
